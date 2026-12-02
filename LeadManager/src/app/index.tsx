@@ -19,7 +19,7 @@ const API_URL = process.env.EXPO_PUBLIC_API_URL?.replace(/\/+$/, '');
 export default function HomeScreen() {
 
 const [leads,setLeads]=useState<Lead[]>([]);
-const [name,setName]=useState('');
+const [name,setName]=useState('');//
 const [email,setEmail]=useState('');
 const [errorMessage,setErrorMessage]=useState('');
 const activeRequest = useRef<AbortController | null>(null);
